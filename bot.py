@@ -13,7 +13,7 @@ WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")  # GitHub Actions対応
 STATE_FILE = Path("state.json")
 SEND_INTERVAL = 0.7
 MAX_LINKS = 1000
-CHECK_ENTRIES = 2
+CHECK_ENTRIES = 1
 
 
 # ===== URL正規化 =====
